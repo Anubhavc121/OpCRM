@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Operations CRM Backend
 
 A minimal, well-architected backend system for an Operations CRM that manages organizations, users with roles, tasks/tickets, and activity tracking.
@@ -429,3 +430,4 @@ This is a technical evaluation project.
 ## 👤 Author
 
 Built with focus on clean architecture, best practices, and production-ready patterns.
+
